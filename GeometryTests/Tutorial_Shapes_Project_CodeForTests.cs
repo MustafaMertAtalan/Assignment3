@@ -48,8 +48,7 @@ namespace GeometryTests
         [Test]
         public void TestNegativeDimensions()
         {
-            // Negatif değer verildiğinde kodun çökmediğini (exception fırlatmadığını) doğrularız.
-            // Matematiksel sonuç negatif çıkabilir, bu yüzden alan kontrolünü sildik.
+           
             IShape negCylinder = new Cylinder(-3, 7);
             Assert.DoesNotThrow(() => negCylinder.CalculateArea());
         }
